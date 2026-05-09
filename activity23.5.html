@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <p>Sum of numbers using Arguments</p>
+        <script>
+            function findsum(){
+                var sum= 0;
+                for(var i = 0; i < arguments.length; i++){
+                    sum = sum + arguments[i];
+                }
+                return sum;
+            }
+            var result = findsum(10,20,30,40);
+            document.write("sum of numbers: " + result + "<br><br>");
+            var angle= 30;
+
+            var radians = angle * (Math.PI/180);
+            var sinvalue = Math.sin(radians);
+            var cosvalue = Math.cos(radians);
+            var sinvalue = Math.tan(radians);
+
+            document.write("Angle: " + angle + "<br>");
+             document.write("sin: " + sinvalue + "<br>");
+              document.write("cos: " + cosvalue+ "<br>");
+               document.write("tan: " + tanvalue + "<br>");
+
+
+
+
+
+        </script>
+    </body>
+</html>
